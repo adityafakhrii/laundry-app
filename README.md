@@ -1,115 +1,50 @@
+# Laundry App (`laundry-ujikom`)
 
-<p align="center"><img src="https://res.cloudinary.com/dtfbvvkyp/image/upload/v1566331377/laravel-logolockup-cmyk-red.svg" width="400"></p>
+Aplikasi pengelolaan laundry berbasis web untuk Uji Kompetensi Keahlian (Ujikom) SMKN 2 Sukabumi, dibuat oleh Aditya Fakhri Riansyah (XII RPL 2).
 
-<p align="center">
-<a href="https://travis-ci.org/laravel/framework"><img src="https://travis-ci.org/laravel/framework.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/d/total.svg" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/v/stable.svg" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/license.svg" alt="License"></a>
-</p>
+## Fitur Utama
 
-## About Laravel
+- **Super Admin**: Manajemen outlet, owner, dan admin.
+- **Admin**: Manajemen kasir, paket laundry, member, keranjang, transaksi, dan ekspor laporan PDF.
+- **Kasir**: Manajemen member, keranjang pesanan, transaksi pembayaran (biaya tambahan, diskon, pajak), riwayat transaksi, update status pengerjaan (selesai / diambil), dan ekspor PDF.
+- **Owner**: Monitoring data transaksi dan ekspor laporan transaksi PDF.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Tech Stack
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- **Backend**: PHP 8.2+, Laravel 12, Laravel DomPDF
+- **Frontend**: Vite, Sass, Axios, Lodash
+- **Database**: MySQL / MariaDB (skema tersedia di `laundry-ujikom.sql`)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Cara Menjalankan
 
-## Learning Laravel
+1. Clone repository dan masuk ke folder project:
+   ```bash
+   git clone https://github.com/adityafakhrii/laundry-app.git
+   cd laundry-app
+   ```
+2. Install dependency PHP dan Node.js:
+   ```bash
+   composer install
+   npm install
+   npm run build
+   ```
+3. Salin file `.env.example` menjadi `.env`, sesuaikan konfigurasi database, lalu import `laundry-ujikom.sql` ke database MySQL/MariaDB Anda.
+4. Generate application key dan jalankan server lokal:
+   ```bash
+   php artisan key:generate
+   php artisan serve
+   ```
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Akun Demo
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 1500 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Berikut adalah akun untuk mengakses aplikasi ini (`/login`):
 
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
-
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[British Software Development](https://www.britishsoftware.co)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- [UserInsights](https://userinsights.com)
-- [Fragrantica](https://www.fragrantica.com)
-- [SOFTonSOFA](https://softonsofa.com/)
-- [User10](https://user10.com)
-- [Soumettre.fr](https://soumettre.fr/)
-- [CodeBrisk](https://codebrisk.com)
-- [1Forge](https://1forge.com)
-- [TECPRESSO](https://tecpresso.co.jp/)
-- [Runtime Converter](http://runtimeconverter.com/)
-- [WebL'Agence](https://weblagence.com/)
-- [Invoice Ninja](https://www.invoiceninja.com)
-- [iMi digital](https://www.imi-digital.de/)
-- [Earthlink](https://www.earthlink.ro/)
-- [Steadfast Collective](https://steadfastcollective.com/)
-- [We Are The Robots Inc.](https://watr.mx/)
-- [Understand.io](https://www.understand.io/)
-- [Abdel Elrafa](https://abdelelrafa.com)
-- [Hyper Host](https://hyper.host)
-- [Appoly](https://www.appoly.co.uk)
-- [OP.GG](https://op.gg)
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-=======
-# laundry-ujikom
-Aplikasi Pengelolaan Laundry | Uji Kompetensi Keahlian SMKN 2 Sukabumi
-Dibuat oleh Aditya Fakhri Riansyah - XII RPL 2
-
-Berikut adalah akun untuk dapat mengakses aplikasi ini.
-
-Super Admin :
- user  = super_admin
- pass  = admin
-
-Admin 1 :
- user = admin1
- pass = admin
-
-Admin 2 :
- user = admin2
- pass = admin
-
-Owner 1 : 
- user = owner1
- pass = owner
-
-Owner 2 :
- user = owner2
- pass = owner
-
-Kasir 1 :
- user = kasir1
- pass = kasir
-
-Kasir 2 :
- user = kasir2
- pass = kasir
- 
->>>>>>> 78482ec63fc865c712445f67f54c2b40553ad933
+| Role | Username | Password |
+| :--- | :--- | :--- |
+| Super Admin | `super_admin` | `admin` |
+| Admin 1 | `admin1` | `admin` |
+| Admin 2 | `admin2` | `admin` |
+| Owner 1 | `owner1` | `owner` |
+| Owner 2 | `owner2` | `owner` |
+| Kasir 1 | `kasir1` | `kasir` |
+| Kasir 2 | `kasir2` | `kasir` |
